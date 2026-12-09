@@ -10,14 +10,14 @@
 # contact-finder-lite
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/contact-finder-lite/blob/main/LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Tests](https://github.com/tidybytetools/contact-finder-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/contact-finder-lite/actions/workflows/tests.yml)
 
 Free tool that finds the public contact details on one website: emails (also written like name [at] site [dot] com), phone links, and LinkedIn, X, Facebook and Instagram pages. It checks the home page plus a few contact and about pages.
 
 Need it at scale in the cloud? The pay-per-use [Website Contact Finder - Emails, Phones & Socials](https://apify.com/tidybytetools/website-contact-finder?utm_source=github&utm_medium=readme&utm_campaign=contact-finder-lite) on Apify costs $0.004 per website scanned, failed sites and repeats free. It scans whole lists of websites at once, checks up to 20 pages per site, finds 9 social networks (YouTube, TikTok, GitHub and more), and works from the Apify API, n8n, Make and MCP.
 
-Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.9 and newer, on Windows, Mac and Linux.
+Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.10 and newer, on Windows, Mac and Linux.
 
 Also searched as: ES: buscar correos de una web / PT: encontrar e-mails de sites / DE: Kontaktdaten von Websites finden / FR: trouver les e-mails d'un site / JA: ウェブサイト 連絡先 抽出
 
