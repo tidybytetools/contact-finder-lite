@@ -1,0 +1,9 @@
+# contact-finder-lite
+
+> Find the public emails, phone links and social pages on one website. Obeys robots.txt. No installs.
+
+- Install: pip install git+https://github.com/tidybytetools/contact-finder-lite
+- Command: contact-finder-lite --help
+- Exit codes: 0 ok, 1 some items failed, 2 bad input
+- Cloud version (pay per use): https://apify.com/tidybytetools/website-contact-finder
+- License: MIT
